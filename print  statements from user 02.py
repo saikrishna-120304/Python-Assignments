@@ -4,7 +4,7 @@ First_name = input("Enter your First name:")
 
 Last_name = input("Enter your Last name: ")
 
-Date_of_Birth = (input("Enter your Date of Birth(DD/MM/YYYY): "))
+Date_of_Birth = input("Enter your Date of Birth(DD/MM/YYYY): ")
 
 Blood_Group = input("Enter your Blood Group: ")
 
